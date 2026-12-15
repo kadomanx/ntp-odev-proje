@@ -1,0 +1,4 @@
+# Bu dosyayı config/db.properties olarak kopyalayıp kendi PostgreSQL bilgilerinizi girin.
+db.url=jdbc:postgresql://localhost:5432/milyoner_db
+db.user=postgres
+db.password=sifreniz

@@ -1,0 +1,5 @@
+kategori,soru_metni,sik_a,sik_b,sik_c,sik_d,dogru_sik,seviye
+Bilim ve Teknoloji,"Işığın boşluktaki hızı yaklaşık olarak saniyede kaç kilometredir?",150000,300000,450000,600000,B,2
+Tarih,"Malazgirt Meydan Muharebesi hangi yılda gerçekleşmiştir?",1071,1096,1176,1243,A,1
+Coğrafya,"Van Gölü'nün bulunduğu bölgemiz aşağıdakilerden hangisidir?",Karadeniz,İç Anadolu,Doğu Anadolu,Güneydoğu Anadolu,C,1
+Sanat ve Edebiyat,"""İnce Memed"" roman serisinin yazarı olan ünlü Türk edebiyatçı kimdir?",Orhan Kemal,Kemal Tahir,Sabahattin Ali,Yaşar Kemal,D,2
