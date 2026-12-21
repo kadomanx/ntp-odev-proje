@@ -51,11 +51,11 @@ Proje konusu olarak kuralları herkesçe bilinen bir bilgi yarışması alanın�
 
 ## 2. Proje Planlama ve Geliştirme Süreci
 
-Uygulama, tek seferde plansız bir kodlama yaklaşımı yerine kök dizindeki `PLAN.md` mimari şartnamesine bağlı kalınarak **5 geliştirme fazı ve görsel modernizasyon (UI Polish)** aşaması hâlinde adım adım geliştirilmiştir. Her faz tamamlanmadan bir sonraki faza geçilmemiş, katman sınırları ve veritabanı tutarlılığı aşamalı olarak doğrulanmıştır.
+Uygulama, tek seferde plansız bir kodlama yaklaşımı yerine önceden belirlenen mimari şartnameye bağlı kalınarak **5 geliştirme fazı ve görsel modernizasyon (UI Polish)** aşaması hâlinde adım adım geliştirilmiştir. Her faz tamamlanmadan bir sonraki faza geçilmemiş, katman sınırları ve veritabanı tutarlılığı aşamalı olarak doğrulanmıştır.
 
 | Faz | Kapsam ve Gerçekleştirilen Çalışmalar | Temel Çıktılar |
 | :--- | :--- | :--- |
-| **Faz 1 — Mimari ve Veritabanı Tasarımı** | Proje dizin yapısının kurulması, teknik kuralların belirlenmesi, PostgreSQL şemasının ve başlangıç (seed) verilerinin hazırlanması, JDBC sürücüsünün yapılandırılması. | `PLAN.md`, `sql/init.sql`, `config/db.properties.example`, `lib/postgresql-42.7.15.jar` |
+| **Faz 1 — Mimari ve Veritabanı Tasarımı** | Proje dizin yapısının kurulması, teknik kuralların belirlenmesi, PostgreSQL şemasının ve başlangıç (seed) verilerinin hazırlanması, JDBC sürücüsünün yapılandırılması. | `sql/init.sql`, `config/db.properties.example`, `lib/postgresql-42.7.15.jar` |
 | **Faz 2 — Model ve Veri Erişim Katmanı** | Kapsüllenmiş veri modellerinin ve analiz DTO'larının yazılması; Singleton `DBConnection` ve `PreparedStatement` tabanlı DAO sınıflarının oluşturulup bağlantı testinin yapılması. | `com.milyoner.model` (7 sınıf), `com.milyoner.database` (5 sınıf) |
 | **Faz 3 — İş Mantığı ve Yardımcı Servisler** | Soyut `Joker` hiyerarşisi, `OyunModu` strateji sınıfları, 12 basamaklı ödül ağacı ve baraj kurallarını yöneten `OyunMotoru`, RFC 4180 uyumlu `CsvServisi` ve `SesMotoru` geliştirilmesi. | `com.milyoner.joker` (5 sınıf), `com.milyoner.mode` (4 sınıf), `com.milyoner.game` (3 sınıf), `com.milyoner.util` (2 sınıf) |
 | **Faz 4 — Java Swing Kullanıcı Arayüzü** | `CardLayout` tabanlı `AnaPencere` çerçevesi ile Ana Menü, Oyun, Liderlik, İstatistik ve Admin Soru Yönetimi ekranlarının iş mantığından bağımsız biçimde geliştirilmesi. | `com.milyoner.ui` (7 sınıf), `Main.java` |

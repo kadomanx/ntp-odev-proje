@@ -1,5 +1,20 @@
+# Derleme çıktıları
+out/
+*.class
+sources.tmp
+
+# Yerel veritabanı yapılandırması (şifre içerir)
+config/db.properties
+
+# İşletim sistemi ve IDE dosyaları
+.DS_Store
+*.iml
+.idea/
+.vscode/
+
+# Yerel çalışma notları ve teslim dokümanları
+PLAN.md
 PROJE_CALISMA_REHBERI.md
 PROJE_SIFIRDAN_REHBER.md
 SUNUM_NOTLARI.md
-.DS_Store
-.DS_Store
+*.docx
